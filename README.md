@@ -71,3 +71,10 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](LICENSE).
+
+## Execução e testes
+
+Use Node.js 24. Instale com `npm ci`, use `npm run build` para compilar
+e `npm start` para executar o exemplo. Rode `npm test` para a suíte
+unitária e `npm run test:e2e` para testar o endpoint local usando o
+executor nativo do Node.js.

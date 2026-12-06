@@ -1,3 +1,5 @@
+import assert = require('node:assert/strict');
+import { describe, it, beforeEach } from 'node:test';
 import { Test, TestingModule } from '@nestjs/testing';
 import { JogadorService } from './jogador.service';
 
@@ -13,6 +15,6 @@ describe('JogadorService', () => {
   });
 
   it('should be defined', () => {
-    expect(service).toBeDefined();
+    assert.ok(service);
   });
 });
